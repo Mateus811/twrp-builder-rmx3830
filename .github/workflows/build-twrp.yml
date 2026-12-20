@@ -33,7 +33,7 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           source build/envsetup.sh
           lunch twrp_ussi_arm64-eng
-          mka vendorbootimage || mka recoveryimage
+          mka bootimage
 
       - name: Upload artifacts
         if: always()
